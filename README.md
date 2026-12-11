@@ -1,7 +1,7 @@
 # BEPBO Sales Dashboard
 
 Live, static dashboard for BEPBO (Quán Bò Xèo) monthly sales. Hosted on GitHub
-Pages at **bbreport.somtamzaap.vn**.
+Pages at **bb.somtamzaap.vn**.
 
 - `index.html` — fixed dashboard shell (layout, tabs, charts, CSS/JS). Built
   once; do not edit per month.
@@ -34,7 +34,7 @@ into a new `data/YYYY-MM.json` file here.
    git push
    ```
 5. GitHub Pages redeploys automatically (usually under a minute). Refresh
-   `report.somtamzaap.vn` and confirm the new month appears in the dropdown.
+   `bb.somtamzaap.vn` and confirm the new month appears in the dropdown.
 
 No other files need to change for a routine monthly update — `index.html`
 only changes if the dashboard's layout/charts/design system changes.
@@ -45,9 +45,9 @@ At your domain registrar for `somtamzaap.vn`, add:
 
 | Type  | Name       | Value                     |
 |-------|------------|---------------------------|
-| CNAME | `bbreport` | `tiendat281094.github.io` |
+| CNAME | `bb`       | `tiendat281094.github.io` |
 
 GitHub Pages reads the `CNAME` file committed in this repo
-(`bbreport.somtamzaap.vn`) to know which custom domain to serve. Once the DNS
+(`bb.somtamzaap.vn`) to know which custom domain to serve. Once the DNS
 record propagates, GitHub auto-provisions HTTPS for the domain (can take up
 to ~24h, usually much faster).
