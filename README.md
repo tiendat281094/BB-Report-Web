@@ -1,7 +1,7 @@
 # BEPBO Sales Dashboard
 
 Live, static dashboard for BEPBO (Quán Bò Xèo) monthly sales. Hosted on GitHub
-Pages at **bb.somtamzaap.vn**.
+Pages at **report.bepbo.vn** (moved from bb.somtamzaap.vn on 29/12/2026).
 
 - `index.html` — fixed dashboard shell (layout, tabs, charts, CSS/JS). Built
   once; do not edit per month.
@@ -10,8 +10,11 @@ Pages at **bb.somtamzaap.vn**.
   pre-written Vietnamese insight text.
 
 The site does zero AI/analysis work. All numbers and insight text are
-computed locally via the `bb-sales-report` Claude skill and simply pasted
-into a new `data/YYYY-MM.json` file here.
+computed by Claude and committed as a new `data/YYYY-MM.json` file here.
+From January 2027 this runs automatically: Fabi emails the monthly D05/D07
+reports on the 1st, and a Claude scheduled task runs the
+`bb-sales-report-2027` skill and pushes the new month (the older
+`bb-sales-report` skill handles manual HTML-XLS exports).
 
 ## Monthly update procedure
 
@@ -34,20 +37,19 @@ into a new `data/YYYY-MM.json` file here.
    git push
    ```
 5. GitHub Pages redeploys automatically (usually under a minute). Refresh
-   `bb.somtamzaap.vn` and confirm the new month appears in the dropdown.
+   `report.bepbo.vn` and confirm the new month appears in the dropdown.
 
 No other files need to change for a routine monthly update — `index.html`
 only changes if the dashboard's layout/charts/design system changes.
 
 ## DNS setup (one-time)
 
-At your domain registrar for `somtamzaap.vn`, add:
+DNS for `bepbo.vn` is managed in Cloudflare:
 
-| Type  | Name       | Value                     |
-|-------|------------|---------------------------|
-| CNAME | `bb`       | `tiendat281094.github.io` |
+| Type  | Name     | Value                     | Proxy    |
+|-------|----------|---------------------------|----------|
+| CNAME | `report` | `tiendat281094.github.io` | DNS only |
 
-GitHub Pages reads the `CNAME` file committed in this repo
-(`bb.somtamzaap.vn`) to know which custom domain to serve. Once the DNS
-record propagates, GitHub auto-provisions HTTPS for the domain (can take up
-to ~24h, usually much faster).
+Keep it **DNS only** (grey cloud) so GitHub can issue and renew the HTTPS
+certificate. GitHub Pages reads the `CNAME` file committed in this repo
+(`report.bepbo.vn`) to know which custom domain to serve.
