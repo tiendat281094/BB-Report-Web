@@ -1,0 +1,1066 @@
+{
+ "meta": {
+  "dateRange": "01/12/2026 → 31/12/2026 · Dữ liệu hóa đơn chi tiết",
+  "badgeLabel": "THÁNG 12 · 2026",
+  "totalBills": 1500,
+  "numDays": 31,
+  "updatedAt": "01/01/2027"
+ },
+ "kpis": [
+  {
+   "label": "Tổng doanh thu",
+   "value": "1.44 tỷ",
+   "sub": "1.437.282.835 đ",
+   "delta": "↑ 47.4% so với T11",
+   "deltaType": "up",
+   "color": "amber"
+  },
+  {
+   "label": "Số hóa đơn",
+   "value": "1.500",
+   "sub": "hóa đơn trong tháng",
+   "delta": "↑ 374 so với T11",
+   "deltaType": "up",
+   "color": "teal"
+  },
+  {
+   "label": "Trung bình hóa đơn",
+   "value": "958K",
+   "sub": "đồng/hóa đơn",
+   "delta": "↑ 92K so với T11 (866K)",
+   "deltaType": "up",
+   "color": "rose"
+  },
+  {
+   "label": "Lượt khách",
+   "value": "3.864",
+   "sub": "khách trong tháng",
+   "delta": "↑ 1.127 so với T11",
+   "deltaType": "up",
+   "color": "blue"
+  },
+  {
+   "label": "Chi tiêu / khách",
+   "value": "372K",
+   "sub": "chi tiêu bình quân/người",
+   "delta": "↑ 16K so với T11 (356K)",
+   "deltaType": "up",
+   "color": "ink"
+  },
+  {
+   "label": "Tỷ lệ dùng Voucher",
+   "value": "45.5%",
+   "sub": "683 lượt dùng",
+   "delta": "↑ 0.9 đpt so với T11 (44.6%)",
+   "deltaType": "up",
+   "color": "amber"
+  }
+ ],
+ "daily": [
+  {
+   "d": "01/12",
+   "w": "T3",
+   "r": 32016400
+  },
+  {
+   "d": "02/12",
+   "w": "T4",
+   "r": 24967100
+  },
+  {
+   "d": "03/12",
+   "w": "T5",
+   "r": 34275120
+  },
+  {
+   "d": "04/12",
+   "w": "T6",
+   "r": 60649460
+  },
+  {
+   "d": "05/12",
+   "w": "T7",
+   "r": 51720500
+  },
+  {
+   "d": "06/12",
+   "w": "CN",
+   "r": 56221680
+  },
+  {
+   "d": "07/12",
+   "w": "T2",
+   "r": 26406900
+  },
+  {
+   "d": "08/12",
+   "w": "T3",
+   "r": 18397200
+  },
+  {
+   "d": "09/12",
+   "w": "T4",
+   "r": 24442010
+  },
+  {
+   "d": "10/12",
+   "w": "T5",
+   "r": 37882100
+  },
+  {
+   "d": "11/12",
+   "w": "T6",
+   "r": 70043830
+  },
+  {
+   "d": "12/12",
+   "w": "T7",
+   "r": 55091100
+  },
+  {
+   "d": "13/12",
+   "w": "CN",
+   "r": 54064270
+  },
+  {
+   "d": "14/12",
+   "w": "T2",
+   "r": 32329840
+  },
+  {
+   "d": "15/12",
+   "w": "T3",
+   "r": 32324100
+  },
+  {
+   "d": "16/12",
+   "w": "T4",
+   "r": 30785200
+  },
+  {
+   "d": "17/12",
+   "w": "T5",
+   "r": 31622500
+  },
+  {
+   "d": "18/12",
+   "w": "T6",
+   "r": 51789480
+  },
+  {
+   "d": "19/12",
+   "w": "T7",
+   "r": 66236040
+  },
+  {
+   "d": "20/12",
+   "w": "CN",
+   "r": 57554600
+  },
+  {
+   "d": "21/12",
+   "w": "T2",
+   "r": 37091390
+  },
+  {
+   "d": "22/12",
+   "w": "T3",
+   "r": 31853560
+  },
+  {
+   "d": "23/12",
+   "w": "T4",
+   "r": 46751050
+  },
+  {
+   "d": "24/12",
+   "w": "T5",
+   "r": 107213900
+  },
+  {
+   "d": "25/12",
+   "w": "T6",
+   "r": 83652380
+  },
+  {
+   "d": "26/12",
+   "w": "T7",
+   "r": 66521200
+  },
+  {
+   "d": "27/12",
+   "w": "CN",
+   "r": 41374550
+  },
+  {
+   "d": "28/12",
+   "w": "T2",
+   "r": 27188600
+  },
+  {
+   "d": "29/12",
+   "w": "T3",
+   "r": 32948305
+  },
+  {
+   "d": "30/12",
+   "w": "T4",
+   "r": 41464400
+  },
+  {
+   "d": "31/12",
+   "w": "T5",
+   "r": 72404070
+  }
+ ],
+ "weekly": {
+  "labels": [
+   "Tuần 49\n(1/12–6/12)",
+   "Tuần 50\n(7/12–13/12)",
+   "Tuần 51\n(14/12–20/12)",
+   "Tuần 52\n(21/12–27/12)",
+   "Tuần 53\n(28/12–31/12)"
+  ],
+  "values": [
+   259850260,
+   286327410,
+   302641760,
+   414458030,
+   174005375
+  ]
+ },
+ "billDist": {
+  "labels": [
+   "<300k",
+   "300–500k",
+   "500–800k",
+   "800k–1.2M",
+   "1.2–2M",
+   ">2M"
+  ],
+  "values": [
+   160,
+   186,
+   341,
+   451,
+   264,
+   98
+  ]
+ },
+ "billDistNote": "70.4% hoá đơn (1056/1500) nằm trong khoảng 500k–2M (T11: 69%); nhóm trên 1.2M tăng từ 17.8% lên 24.1%, nhóm dưới 500k giảm từ 27% xuống 23.1%.",
+ "pttt": {
+  "labels": [
+   "Thẻ/ATM",
+   "Chuyển khoản",
+   "Tiền mặt",
+   "GR-PAY (Grab)",
+   "ATM,Chuyển khoản",
+   "Tiền mặt,Chuyển khoản",
+   "ATM,Tiền mặt"
+  ],
+  "values": [
+   648984815,
+   499473470,
+   176245850,
+   107915000,
+   2623200,
+   1547500,
+   493000
+  ]
+ },
+ "mom": {
+  "title": "So sánh tháng 11 và tháng 12",
+  "rows": [
+   {
+    "label": "Tổng doanh thu",
+    "prev": "975.0M",
+    "curr": "1.44 tỷ",
+    "delta": "+47.4%",
+    "up": true
+   },
+   {
+    "label": "Số hóa đơn",
+    "prev": "1,126",
+    "curr": "1,500",
+    "delta": "+374",
+    "up": true
+   },
+   {
+    "label": "Trung bình hóa đơn",
+    "prev": "866K",
+    "curr": "958K",
+    "delta": "+92K",
+    "up": true
+   },
+   {
+    "label": "Lượt khách",
+    "prev": "2,737",
+    "curr": "3,864",
+    "delta": "+1,127",
+    "up": true
+   },
+   {
+    "label": "Chi tiêu / khách",
+    "prev": "356K",
+    "curr": "372K",
+    "delta": "+16K",
+    "up": true
+   },
+   {
+    "label": "Món bán chạy #1",
+    "prev": "Crab Pasta 71.75M",
+    "curr": "Christmas Set 117.9M",
+    "delta": "",
+    "up": null
+   }
+  ]
+ },
+ "voucher": {
+  "desc": "683 lượt dùng · 45.5% hóa đơn có voucher",
+  "bars": [
+   {
+    "name": "VÉ XE 15K",
+    "count": 566,
+    "pct": 100.0
+   },
+   {
+    "name": "VÉ XE 30K",
+    "count": 91,
+    "pct": 16.1
+   },
+   {
+    "name": "VÉ XE 45K",
+    "count": 15,
+    "pct": 2.7
+   },
+   {
+    "name": "VÉ XE 60K",
+    "count": 8,
+    "pct": 1.4
+   },
+   {
+    "name": "VÉ XE 75K",
+    "count": 3,
+    "pct": 0.5
+   }
+  ],
+  "insightHtml": "Tỷ lệ voucher <strong>45.5%</strong> (683/1500 hoá đơn), vẫn trên ngưỡng 40% và nhích nhẹ từ 44.6%. Vé xe 15K chiếm <strong>566/683 lượt (82.9%)</strong>, vé 30K trở lên 117 lượt — có thể thử vé xe phân cấp theo giá trị hoá đơn để kéo bill lên."
+ },
+ "dowCA": [
+  {
+   "d": "T2",
+   "am": 50657800,
+   "pm": 72358930,
+   "amAvg": 767542,
+   "pmAvg": 822261
+  },
+  {
+   "d": "T3",
+   "am": 47886305,
+   "pm": 99653260,
+   "amAvg": 736712,
+   "pmAvg": 931339
+  },
+  {
+   "d": "T4",
+   "am": 50058100,
+   "pm": 118351660,
+   "amAvg": 770125,
+   "pmAvg": 903448
+  },
+  {
+   "d": "T5",
+   "am": 73300230,
+   "pm": 210097460,
+   "amAvg": 872622,
+   "pmAvg": 1105776
+  },
+  {
+   "d": "T6",
+   "am": 64276250,
+   "pm": 201858900,
+   "amAvg": 918232,
+   "pmAvg": 1134039
+  },
+  {
+   "d": "T7",
+   "am": 55230840,
+   "pm": 184338000,
+   "amAvg": 936116,
+   "pmAvg": 1024100
+  },
+  {
+   "d": "CN",
+   "am": 55274690,
+   "pm": 153940410,
+   "amAvg": 936859,
+   "pmAvg": 974306
+  }
+ ],
+ "heatmap": {
+  "hours": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "dows": [
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "CN"
+  ],
+  "cells": {
+   "0": {
+    "10": 3,
+    "11": 27,
+    "12": 22,
+    "13": 9,
+    "14": 5,
+    "15": 1,
+    "16": 3,
+    "17": 16,
+    "18": 28,
+    "19": 23,
+    "20": 12,
+    "21": 5
+   },
+   "1": {
+    "10": 1,
+    "11": 22,
+    "12": 31,
+    "13": 7,
+    "14": 4,
+    "15": 4,
+    "16": 1,
+    "17": 11,
+    "18": 31,
+    "19": 35,
+    "20": 15,
+    "21": 10
+   },
+   "2": {
+    "11": 31,
+    "12": 30,
+    "13": 1,
+    "14": 3,
+    "15": 3,
+    "16": 3,
+    "17": 13,
+    "18": 44,
+    "19": 40,
+    "20": 20,
+    "21": 5,
+    "22": 3
+   },
+   "3": {
+    "10": 2,
+    "11": 23,
+    "12": 44,
+    "13": 9,
+    "14": 6,
+    "15": 3,
+    "16": 5,
+    "17": 21,
+    "18": 51,
+    "19": 47,
+    "20": 32,
+    "21": 27,
+    "22": 4
+   },
+   "4": {
+    "10": 1,
+    "11": 30,
+    "12": 26,
+    "13": 9,
+    "14": 4,
+    "15": 6,
+    "16": 5,
+    "17": 16,
+    "18": 40,
+    "19": 62,
+    "20": 30,
+    "21": 15,
+    "22": 3,
+    "23": 1
+   },
+   "5": {
+    "11": 12,
+    "12": 26,
+    "13": 13,
+    "14": 8,
+    "15": 5,
+    "16": 7,
+    "17": 16,
+    "18": 37,
+    "19": 60,
+    "20": 41,
+    "21": 12,
+    "22": 2
+   },
+   "6": {
+    "11": 20,
+    "12": 15,
+    "13": 14,
+    "14": 10,
+    "15": 2,
+    "16": 4,
+    "17": 26,
+    "18": 52,
+    "19": 44,
+    "20": 24,
+    "21": 5,
+    "22": 1
+   }
+  }
+ },
+ "segments": [
+  {
+   "label": "Sáng trong tuần",
+   "bg": "#EAF0FF",
+   "tc": "#1A4080",
+   "revDisplay": "286.2M",
+   "bills": 350,
+   "guests": 1006,
+   "avgBill": 817653,
+   "avgPerGuest": 284472,
+   "note": "Tăng 45.7% so T11 (196.4M → 286.2M): thêm 86 hoá đơn, TB hoá đơn lên 818K; Bò Xèo dẫn đầu với 203 lượt."
+  },
+  {
+   "label": "Sáng cuối tuần",
+   "bg": "#E0F5EF",
+   "tc": "#1A6B5A",
+   "revDisplay": "110.5M",
+   "bills": 118,
+   "guests": 296,
+   "avgBill": 936488,
+   "avgPerGuest": 373329,
+   "note": "Khung nhỏ nhất (7.7% doanh thu), +11.7% so T11; số hoá đơn gần như giữ nguyên (118 so với 116), tăng nhờ chi tiêu/khách 346K → 373K."
+  },
+  {
+   "label": "Tối trong tuần",
+   "bg": "#FDF0E0",
+   "tc": "#C8620A",
+   "revDisplay": "702.3M",
+   "bills": 694,
+   "guests": 1696,
+   "avgBill": 1011989,
+   "avgPerGuest": 414104,
+   "note": "Động lực chính của tháng: 702.3M (+90.9% so T11), 694 hoá đơn (+279), TB 1.01M cao nhất 4 khung; Christmas Set Menu đóng góp 98.1M."
+  },
+  {
+   "label": "Tối cuối tuần",
+   "bg": "#FAEAEC",
+   "tc": "#A03040",
+   "revDisplay": "338.3M",
+   "bills": 338,
+   "guests": 866,
+   "avgBill": 1000824,
+   "avgPerGuest": 390622,
+   "note": "Tăng chậm nhất (+8.5%, 311.8M → 338.3M); chi tiêu/khách giảm nhẹ từ 396K xuống 391K."
+  }
+ ],
+ "bestSellers": [
+  {
+   "n": "Christmas Set Menu 2026",
+   "q": 131,
+   "r": 117900000
+  },
+  {
+   "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+   "q": 314,
+   "r": 109900000
+  },
+  {
+   "n": "BEPBO Bò Xèo",
+   "q": 516,
+   "r": 77400000
+  },
+  {
+   "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+   "q": 485,
+   "r": 72750000
+  },
+  {
+   "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+   "q": 171,
+   "r": 59850000
+  },
+  {
+   "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+   "q": 108,
+   "r": 51840000
+  },
+  {
+   "n": "Fuji Steak 200gr",
+   "q": 115,
+   "r": 51750000
+  },
+  {
+   "n": "Tacos Set/Tacos 3 vị",
+   "q": 231,
+   "r": 41580000
+  },
+  {
+   "n": "Pan-Fried Prawn Salad/Salad Tôm",
+   "q": 299,
+   "r": 37375000
+  },
+  {
+   "n": "Lõi Vai (Top Blade) Aukobee 200gr",
+   "q": 93,
+   "r": 29760000
+  },
+  {
+   "n": "Thăn Ngoại (Striploin) Úc 300gr",
+   "q": 67,
+   "r": 26130000
+  },
+  {
+   "n": "Phu Yen Squid Ink Pasta / Mỳ Mực Phú Yên",
+   "q": 94,
+   "r": 25380000
+  },
+  {
+   "n": "Lõi Vai (Top Blade) Úc 300gr",
+   "q": 70,
+   "r": 22400000
+  },
+  {
+   "n": "Thăn Ngoại (Striploin) Nhật 200gr",
+   "q": 55,
+   "r": 21450000
+  },
+  {
+   "n": "Thăn Nội (Tenderloin) Úc 300gr",
+   "q": 39,
+   "r": 21450000
+  }
+ ],
+ "worstSellersNote": "Các món dưới đây được gọi dưới 10 lần trong kỳ.",
+ "worstSellers": [
+  {
+   "n": "Hải Phòng Cột Điện Pate/Pate Cột Điện",
+   "q": 1,
+   "r": 25000
+  },
+  {
+   "n": "Clear AF Dry Hopped Malt Beverage",
+   "q": 1,
+   "r": 90000
+  },
+  {
+   "n": "Vang Đỏ Fenan Bordeaux Appellation D'Origine Protégée 2020",
+   "q": 2,
+   "r": 1500000
+  },
+  {
+   "n": "Vang Đỏ Château Bonsol Bordeaux Appellation D'Origine Protégée 2018",
+   "q": 2,
+   "r": 1800000
+  },
+  {
+   "n": "Vang Trắng Nuestro Verdejo",
+   "q": 2,
+   "r": 2000000
+  },
+  {
+   "n": "(Ly) Vang Trắng Nuestro Verdejo",
+   "q": 4,
+   "r": 880000
+  },
+  {
+   "n": "Chermoula Sauce/Xốt Chermoula",
+   "q": 9,
+   "r": 360000
+  }
+ ],
+ "segMenu": {
+  "Sáng trong tuần": [
+   {
+    "n": "BEPBO Bò Xèo",
+    "q": 203,
+    "r": 30450000
+   },
+   {
+    "n": "Set Lunch 2",
+    "q": 94,
+    "r": 20680000
+   },
+   {
+    "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+    "q": 54,
+    "r": 18900000
+   },
+   {
+    "n": "Set Lunch 3",
+    "q": 82,
+    "r": 18040000
+   },
+   {
+    "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+    "q": 93,
+    "r": 13950000
+   },
+   {
+    "n": "Set Lunch 1",
+    "q": 54,
+    "r": 10260000
+   },
+   {
+    "n": "Christmas Set Menu 2026",
+    "q": 9,
+    "r": 8100000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+    "q": 23,
+    "r": 8050000
+   }
+  ],
+  "Sáng cuối tuần": [
+   {
+    "n": "Fuji Steak 200gr",
+    "q": 20,
+    "r": 9000000
+   },
+   {
+    "n": "BEPBO Bò Xèo",
+    "q": 56,
+    "r": 8400000
+   },
+   {
+    "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+    "q": 22,
+    "r": 7700000
+   },
+   {
+    "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+    "q": 49,
+    "r": 7350000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+    "q": 15,
+    "r": 5250000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+    "q": 10,
+    "r": 4800000
+   },
+   {
+    "n": "Pan-Fried Prawn Salad/Salad Tôm",
+    "q": 33,
+    "r": 4125000
+   },
+   {
+    "n": "Tacos Set/Tacos 3 vị",
+    "q": 22,
+    "r": 3960000
+   }
+  ],
+  "Tối trong tuần": [
+   {
+    "n": "Christmas Set Menu 2026",
+    "q": 109,
+    "r": 98100000
+   },
+   {
+    "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+    "q": 160,
+    "r": 56000000
+   },
+   {
+    "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+    "q": 200,
+    "r": 30000000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+    "q": 60,
+    "r": 28800000
+   },
+   {
+    "n": "Fuji Steak 200gr",
+    "q": 57,
+    "r": 25650000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+    "q": 73,
+    "r": 25550000
+   },
+   {
+    "n": "BEPBO Bò Xèo",
+    "q": 151,
+    "r": 22650000
+   },
+   {
+    "n": "Tacos Set/Tacos 3 vị",
+    "q": 109,
+    "r": 19620000
+   }
+  ],
+  "Tối cuối tuần": [
+   {
+    "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+    "q": 75,
+    "r": 26250000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+    "q": 60,
+    "r": 21000000
+   },
+   {
+    "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+    "q": 137,
+    "r": 20550000
+   },
+   {
+    "n": "BEPBO Bò Xèo",
+    "q": 102,
+    "r": 15300000
+   },
+   {
+    "n": "Fuji Steak 200gr",
+    "q": 26,
+    "r": 11700000
+   },
+   {
+    "n": "Tacos Set/Tacos 3 vị",
+    "q": 59,
+    "r": 10620000
+   },
+   {
+    "n": "Lõi Vai (Top Blade) Aukobee 200gr",
+    "q": 33,
+    "r": 10560000
+   },
+   {
+    "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+    "q": 22,
+    "r": 10560000
+   }
+  ]
+ },
+ "menuInsights": [
+  {
+   "type": "amber",
+   "label": "PHÂN TÍCH THỰC ĐƠN",
+   "title": "Christmas Set Menu dẫn đầu, món cốt lõi cùng tăng mạnh",
+   "bullets": [
+    "Christmas Set Menu 2026 đạt 131 lượt, 117.9M, xếp #1 doanh thu; 109 lượt (83%) rơi vào tối trong tuần.",
+    "Món cốt lõi tăng mạnh so T11: Crab Pasta 314 lượt, 109.9M (+53%); Bò Xèo 516 lượt, 77.4M (+50%); Fuji Steak 200gr 115 lượt, 51.75M (+67%).",
+    "Nhóm STEAK đạt 379.5M (27.7% doanh thu món); Striploin Úc 300gr, Top Blade Úc 300gr và Tenderloin Úc 300gr vào top 15 (T11 không có)."
+   ]
+  },
+  {
+   "type": "rose",
+   "label": "CẢNH BÁO THỰC ĐƠN",
+   "title": "Tập trung sản phẩm tăng và vang chai bán chậm",
+   "bullets": [
+    "Top 3 món chiếm 22.3% doanh thu món (T11: 20.5%), vượt ngưỡng 20%; Christmas Set là món theo mùa nên tháng 1 cần món thay thế.",
+    "Vang chai Château Bonsol, Fenan Bordeaux và Nuestro Verdejo mỗi loại chỉ 2 chai; cả nhóm WINE đạt 12.15M (0.9% doanh thu món).",
+    "Pate Cột Điện và Clear AF Dry Hopped mỗi món 1 lần; Xốt Chermoula (9 lần) và vang Château Bonsol hai tháng liền dưới ngưỡng 10 lần."
+   ]
+  }
+ ],
+ "customerCallouts": [
+  {
+   "label": "Tối trong tuần",
+   "value": "702.3M",
+   "bg": "var(--ink)",
+   "desc": "48.9% doanh thu tháng, gần gấp đôi T11 (367.9M); TB hoá đơn 1.01M cao nhất 4 khung."
+  },
+  {
+   "label": "24/12",
+   "value": "107.2M",
+   "bg": "var(--rose)",
+   "desc": "Ngày cao nhất tháng (đêm Giáng sinh), gấp 2.3 lần TB ngày (46.4M), 89 hoá đơn."
+  },
+  {
+   "label": "Brunch cuối tuần",
+   "value": "373K",
+   "bg": "var(--teal)",
+   "desc": "Chi tiêu/khách sáng cuối tuần cao hơn sáng ngày thường 31% (284K)."
+  },
+  {
+   "label": "Ca tối",
+   "value": "72.4%",
+   "bg": "var(--blue)",
+   "desc": "Tỷ trọng doanh thu ca tối, vượt ngưỡng cân bằng 70% (T11: 69.7%)."
+  }
+ ],
+ "specialDay": {
+  "prevLabel": "Doanh thu ngày 23/12",
+  "prevVal": "46.8M",
+  "dayLabel": "24/12 (Thứ Năm)",
+  "dayVal": "107.2M",
+  "avgVal": "46.4M",
+  "note": "So sánh theo doanh thu ngày. 24/12 có 89 hoá đơn, TB khoảng 1.2M (dưới ngưỡng 1.3 lần TB tháng), nên đột biến đến chủ yếu từ lượng bàn. 25/12 đạt 83.7M và 31/12 đạt 72.4M; ba ngày cộng lại 263.3M, chiếm 18.3% doanh thu tháng."
+ },
+ "custProfiles": [
+  {
+   "seg": "Sáng trong tuần",
+   "bg": "#EAF0FF",
+   "tc": "#1A4080",
+   "icon": "☕",
+   "insights": [
+    "350 hoá đơn, 1006 khách; chi tiêu/khách 284K, thấp nhất 4 khung nhưng tăng từ 272K.",
+    "Bò Xèo (203 lượt) dẫn đầu; Set Lunch 1/2/3 cộng lại 230 lượt, 49.0M — khách trưa chuộng món trọn gói, giá rõ ràng."
+   ]
+  },
+  {
+   "seg": "Sáng cuối tuần",
+   "bg": "#E0F5EF",
+   "tc": "#1A6B5A",
+   "icon": "🥐",
+   "insights": [
+    "118 hoá đơn, 296 khách; chi tiêu/khách 373K, tăng từ 346K.",
+    "Fuji Steak 200gr dẫn đầu doanh thu khung (20 lượt, 9.0M), trên Bò Xèo và Crab Pasta — khách brunch sẵn sàng gọi steak."
+   ]
+  },
+  {
+   "seg": "Tối trong tuần",
+   "bg": "#FDF0E0",
+   "tc": "#C8620A",
+   "icon": "🍷",
+   "insights": [
+    "694 hoá đơn, 1696 khách, đóng góp 702.3M (48.9%); T5 và T6 tối TB hoá đơn trên 1.1M.",
+    "Christmas Set Menu (109 lượt, 98.1M) và Crab Pasta (160 lượt, 56.0M) dẫn đầu; Striploin Aukobee 200gr (73 lượt) nhiều hơn miếng 300gr (60 lượt)."
+   ]
+  },
+  {
+   "seg": "Tối cuối tuần",
+   "bg": "#FAEAEC",
+   "tc": "#A03040",
+   "icon": "🥂",
+   "insights": [
+    "338 hoá đơn, 866 khách; TB hoá đơn 1.0M, chi tiêu/khách 391K.",
+    "Cao điểm 19h (T7: 60 hoá đơn); Crab Pasta và Striploin Aukobee 200gr dẫn đầu doanh thu khung."
+   ]
+  }
+ ],
+ "growthMatrix": [
+  {
+   "type": "teal",
+   "icon": "🚀",
+   "label": "LÀM NGAY",
+   "title": "Tác động cao, dễ thực hiện",
+   "bullets": [
+    "Thay Christmas Set bằng một set giá cố định cho Tết/Valentine: set mùa lễ đã bán 131 lượt, 117.9M ngay tháng đầu.",
+    "Ưu đãi riêng cho T2–T3: TB chỉ khoảng 30M/ngày, chưa bằng một nửa T6 (66.5M/ngày)."
+   ]
+  },
+  {
+   "type": "amber",
+   "icon": "📈",
+   "label": "ĐẶT CƯỢC TĂNG TRƯỞNG",
+   "title": "Đầu tư dài hạn, tiềm năng lớn",
+   "bullets": [
+    "Phát triển brunch cuối tuần: khung chỉ chiếm 7.7% doanh thu nhưng chi tiêu/khách 373K, cao hơn sáng ngày thường 31%.",
+    "Kênh O2O đạt 415 hoá đơn, 399.3M (27.8% doanh thu) — đáng đầu tư thêm món và hình ảnh riêng cho kênh này."
+   ]
+  },
+  {
+   "type": "blue",
+   "icon": "🔧",
+   "label": "CHỈNH SỬA",
+   "title": "Vấn đề cần khắc phục",
+   "bullets": [
+    "Vang chai gần như không bán (3 loại chỉ 2 chai/loại): gộp danh mục, chuyển sang bán theo ly hoặc ghép vào set bò.",
+    "Rà soát món bán 1 lần/tháng (Pate Cột Điện, Clear AF) và các xốt bán chậm như Chermoula."
+   ]
+  },
+  {
+   "type": "rose",
+   "icon": "⚠️",
+   "label": "THEO DÕI",
+   "title": "Cần quan sát thêm",
+   "bullets": [
+    "Ca tối chiếm 72.4% doanh thu, vượt ngưỡng mất cân bằng 70% (T11: 69.7%).",
+    "Tháng 12 có yếu tố mùa lễ (24/12, 25/12, 31/12 = 18.3% doanh thu); tháng 1 có thể giảm, nên so thêm với cùng kỳ khi có dữ liệu.",
+    "Tối cuối tuần chỉ tăng 8.5% và chi tiêu/khách giảm nhẹ (396K → 391K) trong khi các khung khác tăng."
+   ]
+  }
+ ],
+ "upsell": [
+  {
+   "seg": "Sáng trong tuần",
+   "clr": "#1A4080",
+   "bg": "#EAF0FF",
+   "icon": "☕",
+   "tips": [
+    "<strong>Nâng cấp SET:</strong> Set Lunch 2 bán nhiều nhất (94 lượt) — mời nâng lên Set Lunch 3 kèm đồ uống giá ưu đãi.",
+    "<strong>Bò Xèo + đồ uống:</strong> Bò Xèo 203 lượt ở khung này, gợi ý combo kèm trà/nước ép cho nhóm văn phòng."
+   ]
+  },
+  {
+   "seg": "Sáng cuối tuần",
+   "clr": "#1A6B5A",
+   "bg": "#E0F5EF",
+   "icon": "🥐",
+   "tips": [
+    "<strong>Brunch steak:</strong> Fuji Steak 200gr dẫn đầu khung — làm gói brunch Fuji + mocktail.",
+    "<strong>Món chia sẻ:</strong> Tacos Set và Salad Tôm cho bàn gia đình, nhóm bạn."
+   ]
+  },
+  {
+   "seg": "Tối trong tuần",
+   "clr": "#C8620A",
+   "bg": "#FDF0E0",
+   "icon": "🍷",
+   "tips": [
+    "<strong>Set theo mùa:</strong> giữ một set giá cố định sau Christmas Set (109 lượt ở khung này) cho Tết, Valentine.",
+    "<strong>Nâng 200→300gr:</strong> Striploin Aukobee 200gr 73 lượt so với 300gr 60 lượt — gợi ý miếng lớn kèm vang ly."
+   ]
+  },
+  {
+   "seg": "Tối cuối tuần",
+   "clr": "#A03040",
+   "bg": "#FAEAEC",
+   "icon": "🥂",
+   "tips": [
+    "<strong>Vang chai + đĩa bò chia sẻ:</strong> TB hoá đơn đã 1.0M; ghép vang chai vào set cho bàn từ 4 khách.",
+    "<strong>Đặt bàn trước:</strong> mời đặt khung 18h–19h kèm khai vị, cao điểm nhất của tối cuối tuần."
+   ]
+  }
+ ],
+ "simulator": [
+  {
+   "label": "+50K/hóa đơn",
+   "value": "75.0M/tháng",
+   "desc": "Nếu tăng trung bình hóa đơn thêm 50K trên toàn bộ 1500 hóa đơn."
+  },
+  {
+   "label": "+5% doanh thu ca sáng",
+   "value": "19.8M/tháng",
+   "desc": "Nếu doanh thu ca sáng (396.7M) tăng thêm 5%."
+  },
+  {
+   "label": "T2–T4 thêm 5M/ngày",
+   "value": "70.0M/tháng",
+   "desc": "14 ngày T2–T4 trong tháng, mỗi ngày thêm 5M (hiện TB khoảng 31M/ngày)."
+  },
+  {
+   "label": "+20 hóa đơn brunch cuối tuần",
+   "value": "18.7M/tháng",
+   "desc": "Thêm 20 hóa đơn sáng cuối tuần với TB hiện tại 936K."
+  }
+ ]
+}
